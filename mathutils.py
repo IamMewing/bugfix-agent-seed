@@ -36,15 +36,10 @@ def gcd(a: int, b: int) -> int:
 
 
 def average(numbers: list) -> float:
-    """Return the arithmetic mean of a non-empty list of numbers.
-
-    BUG: divides by len(numbers) + 1 instead of len(numbers),
-         causing the result to always be slightly too small.
-    """
+    """Return the arithmetic mean of a non-empty list of numbers."""
     if not numbers:
         raise ValueError("average() requires a non-empty list")
-    # ~~~ INTENTIONAL BUG: off-by-one in the denominator ~~~
-    return sum(numbers) / (len(numbers) + 1)
+    return sum(numbers) / len(numbers)
 
 
 def is_palindrome(s: str) -> bool:
