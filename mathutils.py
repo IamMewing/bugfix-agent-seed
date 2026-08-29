@@ -44,7 +44,7 @@ def average(numbers: list) -> float:
     if not numbers:
         raise ValueError("average() requires a non-empty list")
     # ~~~ INTENTIONAL BUG: off-by-one in the denominator ~~~
-    return sum(numbers) / (len(numbers) + 1)
+    return sum(numbers) / len(numbers)
 
 
 def is_palindrome(s: str) -> bool:
